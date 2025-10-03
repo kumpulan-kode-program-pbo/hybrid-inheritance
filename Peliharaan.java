@@ -1,0 +1,3 @@
+interface Peliharaan {
+    void bermain();
+}
